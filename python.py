@@ -12,4 +12,4 @@ filtered_data_age= data[data['Age'] > 60]
 print(filtered_data_age)
 count = filtered_data_age.shape
 print("Count of filtered data: {count}")
-
+print("Count of filtered data: {count}")
